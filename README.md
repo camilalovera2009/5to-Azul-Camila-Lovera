@@ -24,3 +24,9 @@ Porque el dueño de la arepera aplica una estrategia de descuento por volumen. E
  ¿Qué pasaría si el patrón cambiara?
  Si el patrón fuera constante (lineal), el precio crecería en proporción directa sin ofrecer ninguna ventaja o rebaja por cantidad, perjudicando al cliente que compra varias arepas.  
  Si el patrón cambiara a un incremento acelerado (exponencial o con aumentos cada vez mayores), comprar más arepas saldría desproporcionadamente costoso, lo que ahuyentaría a los compradores en lugar de motivarlos.
+Clase de 15 de octubre de 2026
+Actividad:
+Paso 1: Identifica un problemaPiensa en una situación cotidiana que pueda resolverse mediante un sistema electrónico sencillo.EjemplosRecordatorio de tareas.Indicador de puerta abierta o cerrada.Sistema de votación.Alarma básica.Indicador de disponibilidad de un espacio.Semáforo peatonal.Sistema de encendido o apagado de una señal.
+Paso 2: Diseña tu propuestaDescribe brevemente:¿Cuál es el problema?¿Quién se beneficiaría de la solución?¿Cómo ayudará tu prototipo a resolver la situación?
+Paso 3: Construye el circuito en TinkercadDebes crear un circuito funcional que incluya al menos:Arduino.Un dispositivo de entrada (pulsador, botón o switch).Una salida (LED o monitor serial).Verifica que todas las conexiones funcionen correctamente.Paso 4: Programa la soluciónDesarrolla la lógica necesaria para que tu sistema responda al problema identificado.Tu programa debe:Leer una entrada.Procesar una condición.Generar una respuesta.Realiza pruebas hasta verificar que el sistema funcione correctamente.
+https://www.tinkercad.com/things/i5mhZMExPLc/editel?returnTo=%2Fdashboard
