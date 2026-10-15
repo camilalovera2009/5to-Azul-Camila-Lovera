@@ -29,4 +29,7 @@ Actividad:
 Paso 1: Identifica un problemaPiensa en una situación cotidiana que pueda resolverse mediante un sistema electrónico sencillo.EjemplosRecordatorio de tareas.Indicador de puerta abierta o cerrada.Sistema de votación.Alarma básica.Indicador de disponibilidad de un espacio.Semáforo peatonal.Sistema de encendido o apagado de una señal.
 Paso 2: Diseña tu propuestaDescribe brevemente:¿Cuál es el problema?¿Quién se beneficiaría de la solución?¿Cómo ayudará tu prototipo a resolver la situación?
 Paso 3: Construye el circuito en TinkercadDebes crear un circuito funcional que incluya al menos:Arduino.Un dispositivo de entrada (pulsador, botón o switch).Una salida (LED o monitor serial).Verifica que todas las conexiones funcionen correctamente.Paso 4: Programa la soluciónDesarrolla la lógica necesaria para que tu sistema responda al problema identificado.Tu programa debe:Leer una entrada.Procesar una condición.Generar una respuesta.Realiza pruebas hasta verificar que el sistema funcione correctamente.
+Problema: las personas pierden tiempo tocando la puerta o esperando sin saber si un espacio esta libre.
+Beneficiados:estudiantes,personal de una escuela u oficina
+Solucion:un pulsador alterna el estado del espacio. LED verde = libre, LED rojo = ocupado. El monitor serial tambien muestra el estado
 https://www.tinkercad.com/things/i5mhZMExPLc/editel?returnTo=%2Fdashboard
