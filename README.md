@@ -1,4 +1,8 @@
 # 5to-Azul-Camila-Lovera
+
+<img width="569" height="83" alt="image" src="https://github.com/user-attachments/assets/f897dee8-3265-41c9-9506-ef5369422684" />
+
+
 Pensamiento Computacional
 Clase de 24/09/26
 Actividad:
