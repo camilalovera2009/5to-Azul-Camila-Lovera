@@ -39,3 +39,6 @@ https://www.tinkercad.com/things/i5mhZMExPLc/editel?returnTo=%2Fdashboard
 <img width="1654" height="1240" alt="802E1F89-36B7-4FDF-86FB-9A5DE26F3DE8" src="https://github.com/user-attachments/assets/1d016a90-5b39-4b1f-91b6-cefcb9648db6" />
 <img width="1180" height="820" alt="20CAB2FC-CC6C-494C-8A4E-DB36A6E65CBF" src="https://github.com/user-attachments/assets/54c266b1-7f43-4cbd-8368-244b1d7c4d04" />
 <img width="1180" height="820" alt="F2E62759-6E7C-4A84-B251-53237A0B128A" src="https://github.com/user-attachments/assets/904b116f-8a54-48cc-98b9-ccae977eb7f3" />
+Que metas debo hacer para mejorar en el próximo lapso?
+Asegurarme de montar todas las actividades realizadas en clase en el github es decir actualizarlo de vez en cuando.
+Hacer que mi GitHub sea mucho más organizado y legible para presentarlo de la manera formal que se pide.
